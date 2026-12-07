@@ -1,6 +1,6 @@
 [tools]
 actionlint = "1.7.12"
-node = "26.13.1"
+node = "26.14.0"
 
 [tasks.check]
 description = "Install and build the action bundles"
